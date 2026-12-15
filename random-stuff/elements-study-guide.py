@@ -82,13 +82,14 @@ def symbolsQuiz():
         elementAnswer = elementsDictionary[randomSymbolChosen]
         print("What is the symbol for this element: {}?".format(elementAnswer))
         answer = input("Enter answer here: ")
-        if answer == randomSymbolChosen:
+        answer = answer.lower()
+        if answer == randomSymbolChosen.lower():
             questionsGotThrough += 1
             score += 1
             print("You got it right. Your score is:", score,"out of 54. only",numberOfElements - questionsGotThrough,"left.")
-        elif answer != randomSymbolChosen:
+        elif answer != randomSymbolChosen.lower():
             questionsGotThrough += 1
-            print("Sorandomy, incorrect. The correct answer was:", randomSymbolChosen, "Your score is:", score,"out of 54. only",numberOfElements - questionsGotThrough,"left.")
+            print("Sorry, incorrect. The correct answer was:", randomSymbolChosen, "Your score is:", score,"out of 54. only",numberOfElements - questionsGotThrough,"left.")
     print("Good job. you got", score,"correct.")
     returnInput = int(input("to go back to welcome interface, press 1, press 2 to QUIT PROGRAM"))
     if returnInput == 1:
@@ -112,13 +113,14 @@ def elementsQuiz():
         elementAnswer = elementsDictionary[randomSymbolChosen]
         print("What is the element corresponding to this symbol: {}?".format(randomSymbolChosen))
         answer = input("Enter answer here: ")
-        if answer == elementAnswer:
+        answer = answer.lower
+        if answer == elementAnswer.lower():
             questionsGotThrough += 1
             score += 1
             print("You got it right. Your score is:", score,"out of 54. only",numberOfElements - questionsGotThrough,"left.")
-        elif answer != elementAnswer:
+        elif answer != elementAnswer.lower():
             questionsGotThrough += 1
-            print("Sorandomy, incorrect. The correct answer was", elementAnswer, "Your score is:", score,"out of 54. only",numberOfElements - questionsGotThrough,"left.")
+            print("Sorry, incorrect. The correct answer was", elementAnswer, "Your score is:", score,"out of 54. only",numberOfElements - questionsGotThrough,"left.")
     print("Good job. you got", score,"correct.")
     returnInput = int(input("to go back to welcome interface, press 1, press 2 to QUIT PROGRAM"))
     if returnInput == 1:
